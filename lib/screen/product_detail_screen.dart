@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:praktikuiux/model/product_model.dart';
+import 'package:praktikuiux/screen/cart_screen.dart';
 import 'package:praktikuiux/screen/home_page.dart';
 
 class ProductDetailScreen extends StatelessWidget {
@@ -104,7 +105,12 @@ class ProductDetailScreen extends StatelessWidget {
                   const SizedBox(width: 15),
                   Expanded(
                     child: ElevatedButton(
-                      onPressed: () {},
+                      onPressed: () {
+                        Navigator.push(
+                          context,
+                          MaterialPageRoute(builder: (_) => CartScreen()),
+                        );
+                      },
                       style: ElevatedButton.styleFrom(
                         backgroundColor: Colors.blueAccent,
                         padding: EdgeInsets.symmetric(vertical: 15),

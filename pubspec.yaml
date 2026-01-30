@@ -66,6 +66,10 @@ flutter:
     - assets/rolex.jpg
     - assets/macbookpro.jpg
     - assets/airpodspro.jpg
+    - assets/fruit.png
+    - assets/banana.png
+    - assets/avocado.png
+    - assets/orange.png
 
   # An image asset can refer to one or more resolution-specific "variants", see
   # https://flutter.dev/to/resolution-aware-images

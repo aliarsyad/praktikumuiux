@@ -54,7 +54,7 @@ class CartScreen extends StatelessWidget {
                 style: TextStyle(fontSize: 16, color: Colors.grey),
               ),
               Text(
-                'Rp 20.000.000',
+                'Rp 50.000',
                 style: TextStyle(
                   fontSize: 18,
                   fontWeight: FontWeight.bold,
@@ -114,7 +114,7 @@ class CartScreen extends StatelessWidget {
               color: Colors.blue[50],
               borderRadius: BorderRadius.circular(10),
             ),
-            child: Icon(Icons.image, color: Colors.blueAccent),
+            child: Image.asset('assets/fruit.png'),
           ),
           SizedBox(width: 15),
 
@@ -124,12 +124,12 @@ class CartScreen extends StatelessWidget {
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 Text(
-                  'MacBook Pro M2',
+                  'Apel Merah',
                   style: TextStyle(fontWeight: FontWeight.bold, fontSize: 16),
                 ),
                 SizedBox(height: 5),
                 Text(
-                  'Rp 20.000.000',
+                  'Rp 20.000',
                   style: TextStyle(
                     color: Colors.blueAccent,
                     fontWeight: FontWeight.w600,

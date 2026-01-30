@@ -14,31 +14,31 @@ class Product {
 
 List<Product> dummyProduct = [
   Product(
-    name: 'MacBook Pro',
-    price: '20.000.000',
-    image: 'assets/macbookpro.jpg',
+    name: 'Apel Merah',
+    price: '25.000',
+    image: 'assets/fruit.png',
     description:
-        'Monster produktivitas! MacBook Pro 2025 dengan performa chip terbaru. Sangat cocok untuk desainer dan developer yang butuh kecepatan tinggi tanpa kompromi.',
+        'Apel fuji segar dengan rasa manis yang pas dan tekstur renyah. Kaya akan vitamin C untuk menjaga kesehatanmu setiap hari.',
   ),
   Product(
-    name: 'iPhone 15',
-    price: '15.000.000',
-    image: 'assets/iphone.jpg',
+    name: 'Jeruk Sunkist',
+    price: '30.000',
+    image: 'assets/orange.png',
     description:
-        'Lupakan kamera biasa. iPhone 15 hadir dengan kualitas sinematik di saku Anda. Kondisi unit sangat istimewa, mulus luar dalam seperti baru keluar dari box.',
+        'Jeruk Sunkist pilihan dengan kandungan air melimpah. Sangat segar jika dijadikan jus atau dikonsumsi langsung di siang hari.',
   ),
   Product(
-    name: 'AppleWatch',
-    price: '7.000.000',
-    image: 'assets/rolex.jpg',
+    name: 'Pisang Cavendish',
+    price: '18.000',
+    image: 'assets/banana.png',
     description:
-        'Partner olahraga terbaik untuk gaya hidup sehat Anda. Sensor akurat, desain elegan, dan strap masih sangat bersih. Investasi tepat untuk pergelangan tangan Anda.',
+        'Pisang Cavendish kualitas premium dengan kematangan sempurna. Sumber energi instan yang baik untuk kamu yang aktif berolahraga.',
   ),
   Product(
-    name: 'AirPods',
-    price: '3.500.000',
-    image: 'assets/airpodspro.jpg',
+    name: 'Alpukat Mentega',
+    price: '45.000',
+    image: 'assets/avocado.png',
     description:
-        'Rasakan sensasi audio spasial yang imersif. Noise cancelling-nya masih bekerja sempurna, memblokir suara bising sekitar agar Anda fokus pada musik favorit.',
+        'Alpukat mentega yang lembut dan gurih. Sangat cocok untuk bahan salad, sandwich, atau jus kental yang nikmat.',
   ),
 ];
